@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Bby ❤️</title>
+
+<style>
+body{
+    background:pink;
+    text-align:center;
+    font-family:Arial;
+    margin-top:100px;
+}
+
+h1{
+    color:#ff0066;
+}
+
+button{
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    padding:15px 30px;
+    font-size:20px;
+    margin:10px;
+}
+
+#yesBtn{
+    background:#00cc66;
+    color:white;
+}
+
+#noBtn{
+    background:#ff3333;
+    color:white;
+}
+</style>
+
+</head>
+<body>
+    <audio id="bgMusic" loop>
+    <source src="Daniel Caesar - Loose (Lyrics).mp3" type="audio/mp3">
+</audio>
+
+<button onclick="document.getElementById('bgMusic').play()">
+    Play Music 🎵
+</button>
+</audio>
+
+<h1>Bby happpy 6montharsy pr nw",Kokoee ko chk lr? ❤️</h1>
+
+<button id="yesBtn" onclick="openLetter()">Yes ❤️</button>
+
+<button id="noBtn" onclick="growYes()">No 😭</button>
+
+<script>
+
+let size = 20;
+
+const messages = [
+    
+"No 😭", "tyy chrr p poh🥺", 
+"tgll gyi lr 😢", 
+"tgl m chk doh buu lr❤️", 
+"Give Kokoee a chance 😭", 
+"m chk doh buu poh💔", 
+"bby ka ll chk py lite pr"🥹", 
+"Last chance😔", 
+"Bbyyyyy ❤️", 
+"Okay... click Yes 😭"
+];
+
+let index = 0;
+
+function growYes() {
+
+    size += 10;
+
+    document.getElementById("yesBtn").style.fontSize = size + "px";
+
+    if (index < messages.length - 1) {
+        index++;
+    }
+
+    document.getElementById("noBtn").textContent = messages[index];
+}
+
+function openLetter(){
+
+    let newWindow = window.open("", "_blank");
+
+    newWindow.document.write(`
+    <html>
+    <head>
+        <title>To My Bby ❤️</title>
+
+        <style>
+        body{
+            background:pink;
+            font-family:Arial;
+            text-align:center;
+            padding:40px;
+        }
+
+        .letter{
+            background:white;
+            max-width:800px;
+            margin:auto;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 0 15px rgba(0,0,0,0.2);
+        }
+
+        img{
+            width:300px;
+            border-radius:15px;
+            margin-top:20px;
+        }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="letter">
+
+        <h1>To My Bby ❤️</h1>
+
+        <p>
+        Bbyyy,
+
+        Kokoee really wants to apologize for what Kokoee did today.
+        Kokoee knows that what Kokoee did hurt bby, and Kokoee feels
+        terrible about it.
+
+        Bby means so much to Kokoee. Kokoee understands that saying
+        sorry alone isn't enough to fix everything, but Kokoee wants
+        bby to know that every word here comes from the bottom of
+        Kokoee's heart.
+
+        Kokoee hates himself for making that mistake and never wanted
+        to make bby sad. Kokoee wishes Kokoee could go back and undo
+        what happened.
+
+        Please know that Kokoee loves bby so much. More than anything,
+        Kokoee never wants to lose bby or hurt bby's feelings.
+
+        Kokoee promises to learn from this mistake and become better.
+
+        Thank you for reading this.
+
+        I'm truly sorry.
+
+        I love you so much ❤️
+        </p>
+
+        </div>
+
+    </body>
+    </html>
+    `);
+
+    newWindow.document.close();
+}
+
+</script>
+
+</body>
+</html>
